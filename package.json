@@ -4,17 +4,27 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.mjs",
+    "lint": "pnpx @biomejs/biome check src",
+    "format": "pnpx @biomejs/biome format --write ./src",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.10.0",
   "dependencies": {
+    "-": "^0.0.1",
+    "@prisma/adapter-pg": "^7.6.0",
     "@prisma/client": "^7.6.0",
+    "@types/pg": "^8.20.0",
     "dotenv": "^17.4.0",
     "fastify": "^5.8.4",
+    "fastify-type-provider-zod": "^6.1.0",
     "neverthrow": "^8.2.0",
+    "pg": "^8.20.0",
     "zod": "^4.3.6",
     "zod-to-json-schema": "^3.25.2"
   },
