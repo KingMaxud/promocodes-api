@@ -6,7 +6,7 @@ import {
 } from "fastify-type-provider-zod";
 import { promoRoutes } from "./routes/promo.routes";
 
-const server = Fastify({
+export const server = Fastify({
 	logger: true,
 }).withTypeProvider<ZodTypeProvider>();
 
